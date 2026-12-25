@@ -18,4 +18,4 @@
 - AI Tools: Practiced prompt engineering and AI evaluation.
 
 ## Contact
-(LinkedIn: Your LinkedIn Profile)
+My [ link contact] (https://github.com/soengmeylin/soengmeylin)
