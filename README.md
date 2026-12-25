@@ -1,25 +1,21 @@
 # Greeting And Welcome To My Profile
+## My Digital Literacy & AI Portfolio
 ## About Me
-- I am a student exploring digital literacy, academic research, and artificial intelligence.
+-I am a student interested in digital technology, research, and artificial intelligence. I aim to develop my digital knowledge and use AI responsibly.
 
 ## What I Learned
-- Information Literacy Essentials
-- Research & Citation
-- Digital Ethics
-- Understanding Large Language Models(LLMs)
-- Prompt Engineering
-- AI Ethics & Governance
-- 
-## How To Verify AI Output
-- Cross-check information with reliable sources.
-- Verify facts and references.
-- Identify bias and inaccurate information.
-- Apply critical thinking.
 
-## Tool I use 
-- Zotero
-- GitHub
-- AI Tools
-- 
+- Cross-check AI responses with reliable sources.
+- Verify facts and references before using information.
+- Identify bias and inaccurate AI-generated content.
+- Use critical thinking to evaluate AI outputs.
+- Apply AI ethically and responsibly.
+
+## Tools I Used
+
+- Zotero: Saved and cited research sources.
+-  GitHub: Created and managed my digital portfolio.
+- AI Tools: Practiced prompt engineering and AI evaluation.
+
 ## Contact
-- LinkedIn: My Profile⁠
+(LinkedIn: Your LinkedIn Profile)
